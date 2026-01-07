@@ -12,7 +12,7 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 @Data
 @Entity
-@Table(name = "SPECIES")
+@Table(name = "SPECIES_TYPE")
 public class SpeciesEntity {
 
     @Id
