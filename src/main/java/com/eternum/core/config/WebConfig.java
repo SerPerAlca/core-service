@@ -4,6 +4,7 @@ import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;
 import org.springframework.web.servlet.config.annotation.ResourceHandlerRegistry;
 import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
+import java.io.File;
 
 @Configuration
 public class WebConfig implements WebMvcConfigurer {
@@ -19,10 +20,19 @@ public class WebConfig implements WebMvcConfigurer {
 
     @Override
     public void addResourceHandlers(ResourceHandlerRegistry registry) {
+        String resourcePath;
 
-        // Mapeamos la URL /static/image/** a la carpeta física del disco
-        // Importante: Hay que asegúrarse de que la ruta termina en "/"
+        try {
+            File imagesDirectory = new File("static/image");
+            if (!imagesDirectory.exists()) {
+                imagesDirectory = new File("../static/image");
+            }
+            resourcePath = imagesDirectory.getCanonicalFile().toURI().toString();
+        } catch (Exception e) {
+            resourcePath = "file:./static/image/";
+        }
+
         registry.addResourceHandler("/static/image/**")
-                .addResourceLocations("file:Y:/ETERNUM/APLICACION/static/image/");
+                .addResourceLocations(resourcePath);
     }
 }
