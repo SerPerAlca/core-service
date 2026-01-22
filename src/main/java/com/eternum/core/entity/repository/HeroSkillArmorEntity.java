@@ -1,4 +1,4 @@
-package com.eternum.core.entity;
+package com.eternum.core.entity.repository;
 
 import com.eternum.core.entity.repository.id.HeroSkillArmorId;
 import jakarta.persistence.EmbeddedId;

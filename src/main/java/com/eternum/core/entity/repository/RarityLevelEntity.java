@@ -8,8 +8,6 @@ import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
-import java.math.BigDecimal;
-
 @NoArgsConstructor
 @AllArgsConstructor
 @Data
@@ -27,6 +25,5 @@ public class RarityLevelEntity {
     @Column(name = "COLOR_HEX", nullable = false)
     private String colorHex;
 
-    @Column(name = "DROP_RATE", nullable = false)
-    private BigDecimal dropRate;
+
 }

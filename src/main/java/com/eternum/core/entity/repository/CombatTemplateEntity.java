@@ -12,13 +12,16 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 @Data
 @Entity
-@Table(name = "ITEMS_TYPE")
-public class ItemTypeEntity {
+@Table(name = "COMBAT_TEMPLATES")
+public class CombatTemplateEntity {
 
     @Id
-    @Column(name = "CODE")
-    private String code;
+    @Column(name = "ID")
+    private Long id;
 
-    @Column(name = "DESCRIPTION", nullable = false)
-    private String description;
+    @Column(name = "SCENE_ID")
+    private Long sceneId;
+
+    @Column(name = "DIFFICULTY_LEVEL")
+    private Integer difficultyLevel;
 }

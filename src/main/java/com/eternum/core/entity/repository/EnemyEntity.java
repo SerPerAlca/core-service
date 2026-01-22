@@ -20,6 +20,9 @@ public class EnemyEntity {
     @Column(name = "SPECIES_TYPE", nullable = false)
     private String speciesType;
 
+    @Column(name = "NAME", nullable = false)
+    private String name;
+
     @Column(name = "BASE_STATS_ID", nullable = false)
     private Long baseStatsId;
 
@@ -31,6 +34,12 @@ public class EnemyEntity {
 
     @Column(name = "REWARD")
     private String reward;
+
+    @Column(name = "EXP_POINTS")
+    private Integer expPoints;
+
+    @Column(name = "EVENT_TRIGGER")
+    private String event_trigger;
 
     @Column(name = "PORTRAIT_IMAGE_URL", nullable = false)
     private String portraitImageUrl;

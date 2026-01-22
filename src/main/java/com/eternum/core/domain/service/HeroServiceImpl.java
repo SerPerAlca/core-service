@@ -3,7 +3,6 @@ package com.eternum.core.domain.service;
 import com.eternum.core.database.repository.BaseStatsRepository;
 import com.eternum.core.database.repository.HeroRepository;
 import com.eternum.core.database.repository.HeroSkillWeaponRepository;
-import com.eternum.core.database.repository.WeaponTypeRepository;
 import com.eternum.core.domain.mapper.BaseStatsResponseMapper;
 import com.eternum.core.domain.mapper.HeroResponseMapper;
 import com.eternum.core.entity.model.WeaponTypeHeroModel;
@@ -29,7 +28,6 @@ public class HeroServiceImpl implements HeroService {
 
     private final HeroRepository heroRepository;
     private final BaseStatsRepository baseStatsRepository;
-    private final WeaponTypeRepository weaponTypeRepository;
     private final HeroSkillWeaponRepository heroSkillWeaponRepository;
 
     private final HeroResponseMapper heroResponseMapper;
@@ -72,4 +70,6 @@ public class HeroServiceImpl implements HeroService {
                 })
                 .toList();
     }
+
+
 }

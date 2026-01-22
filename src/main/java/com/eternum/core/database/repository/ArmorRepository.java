@@ -1,0 +1,8 @@
+package com.eternum.core.database.repository;
+
+import com.eternum.core.entity.repository.ArmorEntity;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface ArmorRepository extends JpaRepository<ArmorEntity, Long> {
+
+}

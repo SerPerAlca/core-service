@@ -29,4 +29,5 @@ public class HeroController {
 
         return ok(heroService.getFullHeroes());
     }
+
 }

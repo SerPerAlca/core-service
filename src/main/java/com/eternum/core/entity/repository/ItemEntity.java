@@ -19,14 +19,14 @@ public class ItemEntity {
     @Column(name = "ID")
     private Long id;
 
-    @Column(name = "ITEM_TYPE", nullable = false)
-    private String itemType;
-
     @Column(name = "NAME", nullable = false)
     private String name;
 
     @Column(name = "DESCRIPTION", nullable = false)
     private String description;
+
+    @Column(name = "IMAGE_PATH", nullable = false)
+    private String imagePath;
 
     @Column(name = "WEIGHT", nullable = false)
     private Integer weight;

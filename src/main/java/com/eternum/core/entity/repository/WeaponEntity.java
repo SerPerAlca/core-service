@@ -31,6 +31,9 @@ public class WeaponEntity {
     @Column(name = "DESCRIPTION", nullable = false)
     private String description;
 
+    @Column(name = "IMAGE_PATH", nullable = false)
+    private String imagePath;
+
     @Column(name = "PHYSICAL_ATTACK")
     private Integer physicalAttack;
 
