@@ -1,10 +1,8 @@
 package com.eternum.core.domain.mapper;
 
 import com.eternum.core.entity.model.EnemyCombatModel;
-import com.eternum.core.entity.response.CombatSceneDetail;
-import com.eternum.core.entity.response.EnemyDetail;
-import com.eternum.core.entity.response.LootReward;
-import com.eternum.core.entity.response.StatsEnemy;
+import com.eternum.core.entity.model.SkillEnemyModel;
+import com.eternum.core.entity.response.*;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 
@@ -24,4 +22,6 @@ public interface CombatSceneDetailMapper {
     EnemyDetail toEnemyDetail(EnemyCombatModel model);
 
     StatsEnemy toStats(EnemyCombatModel model);
+
+    SkillEnemy toSkill(SkillEnemyModel skillModel);
 }

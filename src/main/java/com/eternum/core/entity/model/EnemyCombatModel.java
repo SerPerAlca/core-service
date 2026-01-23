@@ -1,11 +1,12 @@
 package com.eternum.core.entity.model;
 
-import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+import java.util.ArrayList;
+import java.util.List;
+
 @Data
-@AllArgsConstructor
 @NoArgsConstructor
 public class EnemyCombatModel {
 
@@ -27,4 +28,28 @@ public class EnemyCombatModel {
     private Integer physicalDefense;
     private Integer magicDefense;
     private Integer movement;
+
+    private List<SkillEnemyModel> skills = new ArrayList<>();
+
+    public EnemyCombatModel(final Long id, final String name, final String description, final Boolean isBoss, final Integer expPoints, final String imagePath,
+                            final Integer quantity, final Integer physicalAttack, final Integer magicAttack, final Integer evasion, final Integer mana,
+                            final Integer vitality, final Integer physicalDefense, final Integer magicDefense, final Integer movement) {
+        this.id = id;
+        this.name = name;
+        this.description = description;
+        this.isBoss = isBoss;
+        this.expPoints = expPoints;
+        this.imagePath = imagePath;
+        this.quantity = quantity;
+        this.physicalAttack = physicalAttack;
+        this.magicAttack = magicAttack;
+        this.evasion = evasion;
+        this.mana = mana;
+        this.vitality = vitality;
+        this.physicalDefense = physicalDefense;
+        this.magicDefense = magicDefense;
+        this.movement = movement;
+
+        this.skills = new ArrayList<>();
+    }
 }

@@ -5,6 +5,8 @@ import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+import java.util.List;
+
 @Data
 @Builder(toBuilder = true)
 @AllArgsConstructor
@@ -25,4 +27,5 @@ public class EnemyDetail {
 
     private StatsEnemy stats;
 
+    private List<SkillEnemy> skills;
 }
