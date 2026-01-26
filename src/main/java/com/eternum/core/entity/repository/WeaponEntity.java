@@ -23,7 +23,7 @@ public class WeaponEntity {
     private String rarity;
 
     @Column(name = "WEAPON_TYPE", nullable = false)
-    private String weaponType;
+    private String weaponTypeCode;
 
     @Column(name = "NAME", nullable = false)
     private String name;

@@ -25,5 +25,4 @@ public class RarityLevelEntity {
     @Column(name = "COLOR_HEX", nullable = false)
     private String colorHex;
 
-
 }

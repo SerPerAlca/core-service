@@ -4,6 +4,7 @@ import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;
 import org.springframework.web.servlet.config.annotation.ResourceHandlerRegistry;
 import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
+
 import java.io.File;
 
 @Configuration
@@ -20,19 +21,22 @@ public class WebConfig implements WebMvcConfigurer {
 
     @Override
     public void addResourceHandlers(ResourceHandlerRegistry registry) {
-        String resourcePath;
+        String rootStaticPath;
 
         try {
-            File imagesDirectory = new File("static/image");
-            if (!imagesDirectory.exists()) {
-                imagesDirectory = new File("../static/image");
+
+            File staticDirectory = new File("static");
+
+            if (!staticDirectory.exists()) {
+                staticDirectory = new File("../static");
             }
-            resourcePath = imagesDirectory.getCanonicalFile().toURI().toString();
+
+            rootStaticPath = staticDirectory.getCanonicalFile().toURI().toString();
         } catch (Exception e) {
-            resourcePath = "file:./static/image/";
+            rootStaticPath = "file:./static/";
         }
 
-        registry.addResourceHandler("/static/image/**")
-                .addResourceLocations(resourcePath);
+        registry.addResourceHandler("/static/**")
+                .addResourceLocations(rootStaticPath);
     }
 }

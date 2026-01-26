@@ -64,7 +64,7 @@ public interface LootMapper {
     @Named("mapWeaponStats")
     @Mapping(target = "physicalAttack", source = "physicalAttack")
     @Mapping(target = "magicAttack", source = "magicAttack")
-    @Mapping(target = "weaponType", source = "weaponType")
+    @Mapping(target = "weaponType", source = "weaponTypeCode")
     @Mapping(target = "weight", source = "weight")
     @Mapping(target = "unlockLevel", source = "unlockLevel")
     @Mapping(target = "specialCondition", source = "specialCondition")
